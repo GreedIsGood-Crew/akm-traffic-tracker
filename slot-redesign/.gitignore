@@ -1,0 +1,7 @@
+out/
+raw/*
+!raw/frame_high.png
+!raw/frame_special.png
+!raw/high_hare.png
+!raw/empty_reel.png
+__pycache__/
