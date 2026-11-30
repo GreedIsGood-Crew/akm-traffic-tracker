@@ -40,15 +40,21 @@ HIGH_TEMPLATE = (
     "same size and position - do not redesign the frame. Inside the frame put a {bg} soft gradient backdrop with "
     "subtle forest silhouettes. The character is shown from the belly up, large and readable at small size, "
     "one paw resting OVER the bottom frame edge and slightly breaking out of the frame for depth. "
-    "Character design follows the funny 'hungry animals' cartoon references. No text."
+    "Character design follows the funny 'hungry animals' cartoon references. "
+    "IMPORTANT: no props or accessories at all - nothing in the paws, no food, no napkin, no scarf, no drool, "
+    "no crumbs; both paws are empty. No text."
 )
 
 LOW_TEMPLATE = (
     COMMON + "\n\nAsset: LOW-PAY card symbol '{glyph}'. "
     "A single big chunky bold rounded cartoon glyph '{glyph}' carved out of wood and painted {color}, thick dark "
     "outline, glossy cartoon highlights, chipped paint edges showing wood grain, a few small green moss tufts "
-    "and tiny leaves on it, {motif}. The glyph stands alone with no frame and no plank behind it. "
-    "Keep the design simpler and less detailed than the animal symbols, and make it perfectly legible. "
+    "and tiny leaves on it, {motif}. Keep the same glyph design as the attached glyph reference (second image). "
+    "Put the glyph inside EXACTLY the attached generated symbol frame (first image) - same shape, same wood, "
+    "moss, ribbon and wheat, same size and position - do not redesign the frame. Inside the frame: a dark "
+    "weathered wooden plank backdrop like the reel background, slightly darker towards the edges. The glyph is "
+    "large, centred, filling most of the frame opening. "
+    "Keep the glyph simpler and less detailed than the animal symbols, and make it perfectly legible. "
     "The only text in the image is '{glyph}'."
 )
 
@@ -69,30 +75,30 @@ JOBS = {
     "high_hare": (
         HIGH_TEMPLATE.format(
             who="the HARE: grey cartoon hare with long ears, big nervous eyes, buck teeth with a chipped tooth, "
-            "drooling a little and hugging his rumbling tummy, wearing a small green folk vest",
+            "one paw on his rumbling tummy, the other paw resting on the frame edge, wearing a small green folk vest",
             bg="pale mint-green",
         ),
         [FRAME, STYLE_A, STYLE_B],
     ),
     "high_wolf": (
         HIGH_TEMPLATE.format(
-            who="the WOLF: grey cartoon wolf leaning on the frame, tongue hanging out hungrily, a white napkin "
-            "tied around the neck, cheeky grin, wearing a small blue folk vest",
+            who="the WOLF: grey cartoon wolf leaning on the frame, tongue hanging out hungrily, "
+            "cheeky grin, wearing a small blue folk vest",
             bg="dusty steel-blue",
         ),
         [FRAME, STYLE_A, STYLE_B, HARE],
     ),
     "high_bear": (
         HIGH_TEMPLATE.format(
-            who="the BEAR: big round brown cartoon bear with a huge belly, happily munching a piece of honeycomb, "
-            "drool and crumbs, wearing a small beige folk shirt",
+            who="the BEAR: big round brown cartoon bear with a huge belly, happy satisfied grin, "
+            "paws resting on the frame edge, wearing a small beige folk shirt",
             bg="warm honey-amber",
         ),
         [FRAME, STYLE_A, STYLE_B, HARE],
     ),
     "high_fox": (
         HIGH_TEMPLATE.format(
-            who="the FOX: sly orange cartoon fox with a fluffy tail curling around, paw at the cheek, sweet "
+            who="the FOX: sly orange cartoon fox with a fluffy tail curling around, paws resting on the frame edge, sweet "
             "cunning smile with a hint of fang, wearing a small burgundy folk vest",
             bg="deep crimson",
         ),
@@ -123,22 +129,22 @@ JOBS = {
     ),
     "low_10": (
         LOW_TEMPLATE.format(glyph="10", color="leafy green", motif="a small carved hare silhouette on the '1'"),
-        [GAME, CURRENT, STYLE_A],
+        [FRAME, "references/glyph_10.jpg", GAME],
     ),
     "low_j": (
         LOW_TEMPLATE.format(glyph="J", color="cool silver-grey", motif="a small carved wolf-tail curl at the hook"),
-        [GAME, CURRENT, STYLE_A],
+        [FRAME, "references/glyph_j.jpg", GAME],
     ),
     "low_q": (
-        LOW_TEMPLATE.format(glyph="Q", color="warm chocolate brown", motif="small carved bear paw prints on it"),
-        [GAME, CURRENT, STYLE_A],
+        LOW_TEMPLATE.format(glyph="Q", color="light warm caramel-brown with bright glossy highlights, clearly lighter than the dark planks behind it", motif="small carved bear paw prints on it"),
+        [FRAME, "references/glyph_q.jpg", GAME],
     ),
     "low_k": (
         LOW_TEMPLATE.format(glyph="K", color="bright fox orange", motif="the leg of the K ends in a fluffy fox tail"),
-        [GAME, CURRENT, STYLE_A],
+        [FRAME, "references/glyph_k.jpg", GAME],
     ),
     "low_a": (
         LOW_TEMPLATE.format(glyph="A", color="shiny golden yellow", motif="a small golden crown on top and a carved sun"),
-        [GAME, CURRENT, STYLE_A],
+        [FRAME, "references/glyph_a.jpg", GAME],
     ),
 }
